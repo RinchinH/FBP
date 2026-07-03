@@ -1,0 +1,19 @@
+[project]
+name = "first-break-picking"
+version = "0.1.0"
+description = "Library for automatic first-break picking in seismic data"
+requires-python = ">=3.9,<3.11"
+dependencies = [
+    "numpy==1.24.4",
+    "scipy==1.10.1",
+    "pandas==2.0.3",
+    "matplotlib==3.7.5",
+    "h5py==3.11.0",
+    "tqdm==4.68.2",
+    "segyio==1.9.12",
+    "tensorflow==2.15.0",
+    "tensorflow-intel==2.15.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["fbp*"]
